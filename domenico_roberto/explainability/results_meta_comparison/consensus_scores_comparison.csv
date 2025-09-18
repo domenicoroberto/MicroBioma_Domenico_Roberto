@@ -1,0 +1,25 @@
+Batterio,Baseline_Score,SAE_Score,In_Baseline,In_SAE,In_Both,Combined_Score,Rank
+ Fusobacterium,7.5,0.0,True,False,False,7.5,1
+ Porphyromonas,7.5,0.0,True,False,False,7.5,2
+ Peptostreptococcus,7.5,0.0,True,False,False,7.5,3
+ Parvimonas,7.255639097744351,0.0,True,False,False,7.255639097744351,4
+ [Eubacterium]_eligens_group,5.114786569813898,0.0,True,False,False,5.114786569813898,5
+ Bilophila,5.096685236206866,0.0,True,False,False,5.096685236206866,6
+ Anaerotruncus,4.0,0.0,True,False,False,4.0,7
+ Lachnospiraceae_ND3007_group,4.0,0.0,True,False,False,4.0,8
+ [Eubacterium]_brachy_group,3.65413533834586,0.0,True,False,False,3.65413533834586,9
+ Lachnospiraceae_NK4A136_group,2.0447894058106164,1.5514873499136128,True,True,True,3.5962767557242294,10
+ [Eubacterium]_siraeum_group,3.50375939849624,0.0,True,False,False,3.50375939849624,11
+ [Ruminococcus]_torques_group,3.20300751879698,0.0,True,False,False,3.20300751879698,12
+ Morganella,0.0,1.6365099835552657,False,True,False,1.6365099835552657,13
+ Varibaculum,0.0,1.632800876735744,False,True,False,1.632800876735744,14
+ Helicobacter,0.0,1.6301275998914144,False,True,False,1.6301275998914144,15
+ Parvibacter,0.0,1.6263607422212,False,True,False,1.6263607422212,16
+ Acetanaerobacterium,0.0,1.6241165762557122,False,True,False,1.6241165762557122,17
+ Enorma,0.0,1.5920098471128354,False,True,False,1.5920098471128354,18
+ Cloacibacterium,0.0,1.572991333282541,False,True,False,1.572991333282541,19
+ Senegalimassilia,0.0,1.551105718626264,False,True,False,1.551105718626264,20
+ Peptoclostridium,0.0,1.5440439306274645,False,True,False,1.5440439306274645,21
+ Peptoniphilus,0.0,1.521357351466157,False,True,False,1.521357351466157,22
+ Selenomonas,0.0,1.5050696068280625,False,True,False,1.5050696068280625,23
+ Escherichia-Shigella,1.1202001998428477,0.0,True,False,False,1.1202001998428477,24

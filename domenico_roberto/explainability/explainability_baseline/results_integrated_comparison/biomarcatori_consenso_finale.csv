@@ -1,0 +1,40 @@
+Batterio,Gini_Score,Gini_Rank,Permutation_Score,Permutation_Rank,Permutation_Reliability,Fold_Change,FC_P_Value,FC_Biological_Role,In_Gini_Top,In_Permutation_Top,In_FC_Significant,Consensus_Score,Consensus_Category,Methods_Count,Final_Ranking,Interpretazione_Integrata,Livello_Evidenza
+ Fusobacterium,0.0261723055381252,1,0.0368421052631579,1,MEDIA,697686.8338171022,2.5268126332967334e-08,PATOGENO_CANDIDATO,True,True,True,7.5,CONSENSO_PATOGENO,3,1,"BATTERIO:  Fusobacterium
+EVIDENZE: Gini Importance (rank 1) | Permutation Importance (rank 1, MEDIA affidabilità) | Fold Change (697686.8x più abbondante in Cancer, PATOGENO_CANDIDATO)
+CONCLUSIONE: Forte candidato biomarcatore patogeno per cancro del colon",EVIDENZA_FORTE
+ Peptostreptococcus,0.0191012349104431,4,0.0270676691729323,2,BASSA,258662.51323494973,2.8264626950165203e-09,PATOGENO_CANDIDATO,True,True,True,7.5,CONSENSO_PATOGENO,3,2,"BATTERIO:  Peptostreptococcus
+EVIDENZE: Gini Importance (rank 4) | Permutation Importance (rank 2, BASSA affidabilità) | Fold Change (258662.5x più abbondante in Cancer, PATOGENO_CANDIDATO)
+CONCLUSIONE: Forte candidato biomarcatore patogeno per cancro del colon",EVIDENZA_FORTE
+ Porphyromonas,0.0212586801139049,3,0.0225563909774436,3,BASSA,751308.601453355,1.0887000367861444e-09,PATOGENO_CANDIDATO,True,True,True,7.5,CONSENSO_PATOGENO,3,3,"BATTERIO:  Porphyromonas
+EVIDENZE: Gini Importance (rank 3) | Permutation Importance (rank 3, BASSA affidabilità) | Fold Change (751308.6x più abbondante in Cancer, PATOGENO_CANDIDATO)
+CONCLUSIONE: Forte candidato biomarcatore patogeno per cancro del colon",EVIDENZA_FORTE
+ Parvimonas,0.0212626355702911,2,0.0090225563909774,8,BASSA,264549.1126788142,9.103270758856288e-08,PATOGENO_CANDIDATO,True,True,True,7.255639097744351,CONSENSO_PATOGENO,3,4,"BATTERIO:  Parvimonas
+EVIDENZE: Gini Importance (rank 2) | Permutation Importance (rank 8, BASSA affidabilità) | Fold Change (264549.1x più abbondante in Cancer, PATOGENO_CANDIDATO)
+CONCLUSIONE: Forte candidato biomarcatore patogeno per cancro del colon",EVIDENZA_FORTE
+ [Eubacterium]_eligens_group,0.0076010112178782,16,0.0120300751879699,6,BASSA,0.7274165830895406,0.0092433143793898,NEUTRO,True,True,True,5.114786569813898,CONSENSO_NEUTRO,3,5,"BATTERIO:  [Eubacterium]_eligens_group
+EVIDENZE: Gini Importance (rank 16) | Permutation Importance (rank 6, BASSA affidabilità) | Fold Change (1.4x meno abbondante in Cancer, NEUTRO)
+CONCLUSIONE: Evidenze contrastanti, necessaria investigazione approfondita",EVIDENZA_MODERATA
+ Bilophila,0.008190805117047,11,0.0135338345864662,5,BASSA,1.3074365597527962,0.0397390358051529,NEUTRO,True,True,True,5.096685236206866,CONSENSO_NEUTRO,3,6,"BATTERIO:  Bilophila
+EVIDENZE: Gini Importance (rank 11) | Permutation Importance (rank 5, BASSA affidabilità) | Fold Change (1.3x più abbondante in Cancer, NEUTRO)
+CONCLUSIONE: Evidenze contrastanti, necessaria investigazione approfondita",EVIDENZA_MODERATA
+ Lachnospiraceae_ND3007_group,0.010938181144557,5,0.0172932330827067,4,BASSA,0.9475472342137798,0.5684159799395124,NON_SIGNIFICATIVO,True,True,False,4.0,CONSENSO_PARZIALE,2,7,"BATTERIO:  Lachnospiraceae_ND3007_group
+EVIDENZE: Gini Importance (rank 5) | Permutation Importance (rank 4, BASSA affidabilità)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE
+ Anaerotruncus,0.0088505828334515,7,0.0,999,NON_PRESENTE,137141.14447660724,0.0010559043525757,PATOGENO_CANDIDATO,True,False,True,4.0,CONSENSO_PARZIALE,2,8,"BATTERIO:  Anaerotruncus
+EVIDENZE: Gini Importance (rank 7) | Fold Change (137141.1x più abbondante in Cancer, PATOGENO_CANDIDATO)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE
+ [Eubacterium]_brachy_group,0.0076159721729643,15,0.0082706766917293,11,BASSA,1.0296192321746331,0.9417650231352545,NON_SIGNIFICATIVO,True,True,False,3.65413533834586,CONSENSO_PARZIALE,2,9,"BATTERIO:  [Eubacterium]_brachy_group
+EVIDENZE: Gini Importance (rank 15) | Permutation Importance (rank 11, BASSA affidabilità)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE
+ [Eubacterium]_siraeum_group,0.0088166072938823,8,0.0075187969924812,12,BASSA,0.9079269610015404,0.4646490097686041,NON_SIGNIFICATIVO,True,True,False,3.50375939849624,CONSENSO_PARZIALE,2,10,"BATTERIO:  [Eubacterium]_siraeum_group
+EVIDENZE: Gini Importance (rank 8) | Permutation Importance (rank 12, BASSA affidabilità)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE
+ [Ruminococcus]_torques_group,0.0086734291186265,10,0.0060150375939849,16,BASSA,1.0139389885706138,0.6988420347661995,NON_SIGNIFICATIVO,True,True,False,3.20300751879698,CONSENSO_PARZIALE,2,11,"BATTERIO:  [Ruminococcus]_torques_group
+EVIDENZE: Gini Importance (rank 10) | Permutation Importance (rank 16, BASSA affidabilità)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE
+ Lachnospiraceae_NK4A136_group,0.0099183185970982,6,0.0,999,NON_PRESENTE,0.8562197214998706,0.0053618587779074,NEUTRO,True,False,True,2.0447894058106164,CONSENSO_PARZIALE,2,12,"BATTERIO:  Lachnospiraceae_NK4A136_group
+EVIDENZE: Gini Importance (rank 6) | Fold Change (1.2x meno abbondante in Cancer, NEUTRO)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE
+ Escherichia-Shigella,0.0,999,0.0052631578947368,18,BASSA,1.263865643455181,0.0030646095390522,NEUTRO,False,True,True,1.1202001998428477,CONSENSO_PARZIALE,2,13,"BATTERIO:  Escherichia-Shigella
+EVIDENZE: Permutation Importance (rank 18, BASSA affidabilità) | Fold Change (1.3x più abbondante in Cancer, NEUTRO)
+CONCLUSIONE: Biomarcatore promettente ma richiede validazione aggiuntiva",EVIDENZA_DEBOLE

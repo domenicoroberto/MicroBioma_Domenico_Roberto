@@ -1,0 +1,10 @@
+Metrica,Valore
+Test_Accuracy,0.6240601503759399
+Training_Time_Seconds,0.1152651309967041
+Calculation_Time_Seconds,23.574768781661987
+Baseline_Accuracy,0.6240601503759399
+Batteri_Importance_Positiva,83.0
+Batteri_Importance_Negativa,139.0
+Batteri_Importance_Zero,235.0
+Max_Importance,0.03684210526315793
+Mean_Importance,-0.0006169691186390356

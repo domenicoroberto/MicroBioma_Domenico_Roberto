@@ -1,0 +1,16 @@
+Metrica,Valore
+SAE_Batteri_Totali_Analizzati,39.0
+SAE_Biomarcatori_Consenso,14.0
+SAE_Percentuale_Consenso,35.8974358974359
+SAE_Overlap_sae_gini_permutation,14.0
+SAE_Overlap_sae_gini_foldchange,2.0
+SAE_Overlap_sae_permutation_foldchange,2.0
+SAE_Overlap_sae_all_three,2.0
+SAE_Correlazione_sae_gini_permutation,0.42857142857142855
+SAE_P_Value_sae_gini_permutation,0.1262738881593127
+SAE_Categoria_SAE_CONSENSO_PARZIALE,12.0
+SAE_Categoria_SAE_NESSUN_CONSENSO,11.0
+SAE_Categoria_SAE_SOLO_GINI,6.0
+SAE_Categoria_SAE_SOLO_PERMUTATION,6.0
+SAE_Categoria_SAE_SOLO_FOLD_CHANGE,2.0
+SAE_Categoria_SAE_CONSENSO_NEUTRO,2.0

@@ -1,0 +1,43 @@
+Batterio,SAE_Gini_Score,SAE_Gini_Rank,SAE_Permutation_Score,SAE_Permutation_Rank,SAE_Permutation_Level,SAE_Fold_Change,SAE_Log2_FC,SAE_FC_P_Value,SAE_FC_Direction,In_SAE_Gini_Top,In_SAE_Permutation_Top,In_SAE_FC_Significant,SAE_Consensus_Score,SAE_Consensus_Category,SAE_Methods_Count,SAE_Final_Ranking,SAE_Interpretazione_Integrata,SAE_Livello_Evidenza
+ Morganella,0.1605957892274572,1,0.0022818739722041,1,ALTA,0.80704314,-0.3092823,0.8826278233293221,NEUTRO,True,True,False,1.6365099835552657,SAE_CONSENSO_PARZIALE,2,1,"BATTERIO (SAE):  Morganella
+EVIDENZE SAE: SAE Gini Mapped (rank 1) | SAE Permutation Mapped (rank 1, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Varibaculum,0.1195661542073402,3,0.002050054795984,2,ALTA,1.1242152,0.16891828,0.391047305844908,NEUTRO,True,True,False,1.632800876735744,SAE_CONSENSO_PARZIALE,2,2,"BATTERIO (SAE):  Varibaculum
+EVIDENZE SAE: SAE Gini Mapped (rank 3) | SAE Permutation Mapped (rank 2, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Helicobacter,0.1015690901189903,9,0.0018829749932134,3,ALTA,1.123256,0.16768673,0.391047305844908,NEUTRO,True,True,False,1.6301275998914144,SAE_CONSENSO_PARZIALE,2,3,"BATTERIO (SAE):  Helicobacter
+EVIDENZE SAE: SAE Gini Mapped (rank 9) | SAE Permutation Mapped (rank 3, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Parvibacter,0.1071636403913681,8,0.001647546388825,9,ALTA,1.1763538,0.23432204,0.391047305844908,NEUTRO,True,True,False,1.6263607422212,SAE_CONSENSO_PARZIALE,2,4,"BATTERIO (SAE):  Parvibacter
+EVIDENZE SAE: SAE Gini Mapped (rank 8) | SAE Permutation Mapped (rank 9, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Acetanaerobacterium,0.1120539886560838,4,0.001507286015982,16,ALTA,1.0365558,0.051797736,0.4082900485365207,NEUTRO,True,True,False,1.6241165762557122,SAE_CONSENSO_PARZIALE,2,5,"BATTERIO (SAE):  Acetanaerobacterium
+EVIDENZE SAE: SAE Gini Mapped (rank 4) | SAE Permutation Mapped (rank 16, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Enorma,0.0980094786012277,11,0.0014911368433245,17,ALTA,1.0288193,0.040989645,0.391047305844908,NEUTRO,True,True,False,1.5920098471128354,SAE_CONSENSO_PARZIALE,2,6,"BATTERIO (SAE):  Enorma
+EVIDENZE SAE: SAE Gini Mapped (rank 11) | SAE Permutation Mapped (rank 17, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Cloacibacterium,0.0967649723912378,12,0.001546985938921,14,ALTA,0.95561993,-0.06549115,0.8821896995073261,NEUTRO,True,True,False,1.572991333282541,SAE_CONSENSO_PARZIALE,2,7,"BATTERIO (SAE):  Cloacibacterium
+EVIDENZE SAE: SAE Gini Mapped (rank 12) | SAE Permutation Mapped (rank 14, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Lachnospiraceae_NK4A136_group,0.0953962972715996,14,0.0015716620980012,10,ALTA,0.8562199,-0.22394675,0.1155877699205368,NEUTRO,True,True,False,1.5514873499136128,SAE_CONSENSO_PARZIALE,2,8,"BATTERIO (SAE):  Lachnospiraceae_NK4A136_group
+EVIDENZE SAE: SAE Gini Mapped (rank 14) | SAE Permutation Mapped (rank 10, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Senegalimassilia,0.0954753380792687,13,0.0014687693348728,19,ALTA,0.7003426,-0.51386726,0.6747343714907359,NEUTRO,True,True,False,1.551105718626264,SAE_CONSENSO_PARZIALE,2,9,"BATTERIO (SAE):  Senegalimassilia
+EVIDENZE SAE: SAE Gini Mapped (rank 13) | SAE Permutation Mapped (rank 19, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Peptoclostridium,0.0950213608830343,15,0.0014813847811822,18,ALTA,1.0903382,0.12477574,0.391047305844908,NEUTRO,True,True,False,1.5440439306274643,SAE_CONSENSO_PARZIALE,2,10,"BATTERIO (SAE):  Peptoclostridium
+EVIDENZE SAE: SAE Gini Mapped (rank 15) | SAE Permutation Mapped (rank 18, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Peptoniphilus,0.0934105133492651,16,0.0016743211173697,8,ALTA,0.8458707,-0.24149099,0.6070233977466497,NEUTRO,True,True,False,1.521357351466157,SAE_CONSENSO_PARZIALE,2,11,"BATTERIO (SAE):  Peptoniphilus
+EVIDENZE SAE: SAE Gini Mapped (rank 16) | SAE Permutation Mapped (rank 8, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Selenomonas,0.092280204165839,18,0.0017866462609149,6,ALTA,0.83205307,-0.26525256,0.9559190214803656,NEUTRO,True,True,False,1.5050696068280625,SAE_CONSENSO_PARZIALE,2,12,"BATTERIO (SAE):  Selenomonas
+EVIDENZE SAE: SAE Gini Mapped (rank 18) | SAE Permutation Mapped (rank 6, ALTA)
+CONCLUSIONE SAE: Biomarcatore promettente secondo SAE+RF, richiede validazione",SAE_EVIDENZA_MODERATA
+ Peptostreptococcus,0.1341709022019205,2,0.001848720507066,4,ALTA,-0.5687329,,0.0002687199891966,NEUTRO,True,True,True,,SAE_CONSENSO_NEUTRO,3,37,"BATTERIO (SAE):  Peptostreptococcus
+EVIDENZE SAE: SAE Gini Mapped (rank 2) | SAE Permutation Mapped (rank 4, ALTA) | Fold Change (-1.8x meno abbondante in Cancer, NEUTRO)
+CONCLUSIONE SAE: Evidenze SAE contrastanti, necessaria investigazione approfondita",SAE_EVIDENZA_FORTE
+ Parvimonas,0.1117127762397735,5,0.0015640344666807,11,ALTA,-0.73961514,,0.0016206634890994,NEUTRO,True,True,True,,SAE_CONSENSO_NEUTRO,3,39,"BATTERIO (SAE):  Parvimonas
+EVIDENZE SAE: SAE Gini Mapped (rank 5) | SAE Permutation Mapped (rank 11, ALTA) | Fold Change (-1.4x meno abbondante in Cancer, NEUTRO)
+CONCLUSIONE SAE: Evidenze SAE contrastanti, necessaria investigazione approfondita",SAE_EVIDENZA_FORTE

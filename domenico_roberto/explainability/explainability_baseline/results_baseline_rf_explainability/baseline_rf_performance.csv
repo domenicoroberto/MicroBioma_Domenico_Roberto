@@ -1,0 +1,6 @@
+Metrica,Valore
+Training_Accuracy,1.0
+Test_Accuracy,0.6240601503759399
+Precision_Cancer,0.5813953488372093
+Recall_Cancer,0.43859649122807015
+F1_Score_Cancer,0.5
