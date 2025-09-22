@@ -1,4 +1,0 @@
-Method,Baseline_Count,SAE_Count,Common_Count,Agreement_Rate
-gini,12,14,3,13.043478260869565
-permutation,11,14,2,8.695652173913043
-foldchange,9,2,2,22.22222222222222

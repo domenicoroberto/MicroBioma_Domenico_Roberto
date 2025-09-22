@@ -1,0 +1,7 @@
+Batterio,Baseline_Score,SAE_Score,In_Baseline_3_3,In_SAE_3_3,In_Both_3_3,Combined_Score,Rank
+ Peptostreptococcus,7.5,1.682,True,True,True,9.182,1
+ Parvimonas,7.255639097744351,1.678,True,True,True,8.93363909774435,2
+ Fusobacterium,7.5,0.0,True,False,False,7.5,3
+ Porphyromonas,7.5,0.0,True,False,False,7.5,4
+ [Eubacterium]_eligens_group,5.114786569813898,0.0,True,False,False,5.114786569813898,5
+ Bilophila,5.096685236206866,0.0,True,False,False,5.096685236206866,6

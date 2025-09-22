@@ -1,0 +1,4 @@
+Method,Baseline_Count_3x3,SAE_Count_3x3,Common_Count_3x3,Agreement_Rate_3x3
+gini,6,2,2,33.33333333333333
+permutation,6,2,2,33.33333333333333
+foldchange,6,2,2,33.33333333333333
